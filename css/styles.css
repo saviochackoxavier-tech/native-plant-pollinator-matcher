@@ -1,0 +1,27 @@
+:root { --leaf:#1f4d36; --pollen:#f2b705; --ink:#17251d; --mist:#eef3ec; }
+body { background:var(--mist); color:var(--ink); font-family:system-ui,sans-serif; }
+[hidden] { display:none !important; }
+.title { font-family:Georgia,'Times New Roman',serif; font-weight:700; }
+.bg-leaf { background:var(--leaf); }
+.bg-pollen { background:var(--pollen); }
+.text-ink { color:var(--ink); }
+#status.error { background:#fde8e4; color:#8a1f11; }
+#status.warn { background:#fff3cd; color:#664d03; }
+.pill { border:1px solid var(--leaf); border-radius:999px; padding:.4rem .9rem; font-size:.875rem; background:#fff; }
+.pill[aria-pressed="true"] { background:var(--leaf); color:#fff; }
+.stat { background:#fff; border-radius:.5rem; padding:.5rem; }
+.stat dt { font-size:.75rem; opacity:.7; }
+.stat dd { font-weight:700; }
+:focus-visible { outline:3px solid var(--pollen); outline-offset:2px; }
+.skeleton { border-radius:.5rem; background:linear-gradient(90deg,#dde6da 25%,#f7faf6 50%,#dde6da 75%); background-size:200% 100%; animation:shimmer 1.4s linear infinite; }
+@keyframes shimmer { from { background-position:200% 0; } to { background-position:-200% 0; } }
+@media (prefers-reduced-motion:reduce) { .skeleton { animation:none; } }
+#map { z-index:0; }
+#pairs-container { grid-template-columns:minmax(0,1fr); }
+.card { background:#fff; border-radius:.75rem; padding:.75rem; display:grid; gap:.5rem; overflow-wrap:anywhere; }
+.badge { justify-self:start; border:1px dashed var(--ink); border-radius:.25rem; padding:.1rem .5rem; font-size:.75rem; font-weight:700; }
+.badge.recorded { border:1px solid var(--leaf); background:var(--leaf); color:#fff; }
+.pill:disabled { opacity:.6; }
+button, input[type=search] { min-height:44px; }
+#search-results button { overflow-wrap:anywhere; }
+main { overflow-wrap:anywhere; } /* long names in the saved list widened phones */
